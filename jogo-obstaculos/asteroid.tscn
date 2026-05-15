@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dycslf70dwl0a"]
+
+[ext_resource type="Script" uid="uid://clh5dap0gpmm4" path="res://asteroid.gd" id="1_p0ukn"]
+[ext_resource type="Texture2D" uid="uid://cajq6fxhft7ci" path="res://gelo.png" id="2_p0ukn"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_p0ukn"]
+radius = 34.20526
+
+[node name="Asteroid" type="Area2D" unique_id=209011978]
+collision_layer = 2
+script = ExtResource("1_p0ukn")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=145069025]
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("2_p0ukn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=862287085]
+shape = SubResource("CircleShape2D_p0ukn")

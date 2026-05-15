@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://d1jstxcmlcdnu"]
+
+[ext_resource type="Script" uid="uid://denw32n87ryi7" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://db4w2jkrw8wss" path="res://player.tscn" id="1_ig7tw"]
+
+[node name="Main" type="Node2D" unique_id=1069943754]
+script = ExtResource("1_0xm2m")
+
+[node name="Player" parent="." unique_id=1046884980 instance=ExtResource("1_ig7tw")]
+position = Vector2(240, 640)
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=372890301]
+
+[node name="ScoreLabel" type="Label" parent="UI" unique_id=1746482130]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 81.0
+offset_bottom = 43.0
+theme_override_font_sizes/font_size = 20
+text = "Score: 0"
+
+[node name="LivesLabel" type="Label" parent="UI" unique_id=1241996925]
+offset_left = 20.0
+offset_top = 50.0
+offset_right = 80.0
+offset_bottom = 73.0
+text = "Vidas: 3"
+
+[node name="GameOverLabel" type="Label" parent="UI" unique_id=239710946]
+offset_left = -364.0
+offset_top = 120.0
+offset_right = 851.0
+offset_bottom = 375.0
+theme_override_font_sizes/font_size = 60
+text = "GAME OVER
+Pressione Enter
+para reiniciar"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SpawnTimer" type="Timer" parent="." unique_id=505991574]
+autostart = true
